@@ -1,0 +1,344 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetNhapXuat" targetNamespace="http://tempuri.org/DataSetNhapXuat.xsd" xmlns:mstns="http://tempuri.org/DataSetNhapXuat.xsd" xmlns="http://tempuri.org/DataSetNhapXuat.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="QUAN_LY_BAN_DIEM_TAM_SANGConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="QUAN_LY_BAN_DIEM_TAM_SANGConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.APP_QLBAN_DIEM_TAM_SANG.Properties.Settings.GlobalReference.Default.QUAN_LY_BAN_DIEM_TAM_SANGConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="DataTableNhapXuatTableAdapter" GeneratorDataComponentClassName="DataTableNhapXuatTableAdapter" Name="DataTableNhapXuat" UserDataComponentName="DataTableNhapXuatTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="QUAN_LY_BAN_DIEM_TAM_SANGConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        CHITIETHOADONNHAP.*, DANHSACHNGUYENLIEU.*, NGUYENLIEU.*, KHO.*, NHACUNGCAP.*, NHANVIEN.*, PHIEUNHAP.*, SANPHAM.*
+FROM            CHITIETHOADONNHAP INNER JOIN
+                         DANHSACHNGUYENLIEU ON CHITIETHOADONNHAP.MANGUYENLIEU = DANHSACHNGUYENLIEU.MANGUYENLIEU INNER JOIN
+                         NGUYENLIEU ON CHITIETHOADONNHAP.MANGUYENLIEU = NGUYENLIEU.MANGUYENLIEU AND DANHSACHNGUYENLIEU.MANGUYENLIEU = NGUYENLIEU.MANGUYENLIEU INNER JOIN
+                         KHO ON NGUYENLIEU.MAKHO = KHO.MAKHO INNER JOIN
+                         NHACUNGCAP ON CHITIETHOADONNHAP.MANCC = NHACUNGCAP.MANCC INNER JOIN
+                         PHIEUNHAP ON CHITIETHOADONNHAP.MAPHIEUNHAP = PHIEUNHAP.MAPHIEUNHAP INNER JOIN
+                         NHANVIEN ON PHIEUNHAP.MANV = NHANVIEN.MANV INNER JOIN
+                         SANPHAM ON DANHSACHNGUYENLIEU.MASP = SANPHAM.MASP</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="MANGUYENLIEU" DataSetColumn="MANGUYENLIEU" />
+              <Mapping SourceColumn="MAPHIEUNHAP" DataSetColumn="MAPHIEUNHAP" />
+              <Mapping SourceColumn="MANCC" DataSetColumn="MANCC" />
+              <Mapping SourceColumn="SOLUONG" DataSetColumn="SOLUONG" />
+              <Mapping SourceColumn="DONGIA" DataSetColumn="DONGIA" />
+              <Mapping SourceColumn="THANHTIEN" DataSetColumn="THANHTIEN" />
+              <Mapping SourceColumn="MANGUYENLIEU1" DataSetColumn="MANGUYENLIEU1" />
+              <Mapping SourceColumn="MASP" DataSetColumn="MASP" />
+              <Mapping SourceColumn="SOLUONGSUDUNG" DataSetColumn="SOLUONGSUDUNG" />
+              <Mapping SourceColumn="MANGUYENLIEU2" DataSetColumn="MANGUYENLIEU2" />
+              <Mapping SourceColumn="TENNGUYENLIEU" DataSetColumn="TENNGUYENLIEU" />
+              <Mapping SourceColumn="SOLUONG1" DataSetColumn="SOLUONG1" />
+              <Mapping SourceColumn="DONVI" DataSetColumn="DONVI" />
+              <Mapping SourceColumn="MAKHO" DataSetColumn="MAKHO" />
+              <Mapping SourceColumn="HANSD" DataSetColumn="HANSD" />
+              <Mapping SourceColumn="GIANHAP" DataSetColumn="GIANHAP" />
+              <Mapping SourceColumn="TRANGTHAI" DataSetColumn="TRANGTHAI" />
+              <Mapping SourceColumn="GHICHU" DataSetColumn="GHICHU" />
+              <Mapping SourceColumn="MAKHO1" DataSetColumn="MAKHO1" />
+              <Mapping SourceColumn="TENKHO" DataSetColumn="TENKHO" />
+              <Mapping SourceColumn="MANCC1" DataSetColumn="MANCC1" />
+              <Mapping SourceColumn="TENNCC" DataSetColumn="TENNCC" />
+              <Mapping SourceColumn="DiaChi" DataSetColumn="DiaChi" />
+              <Mapping SourceColumn="SoDienThoai" DataSetColumn="SoDienThoai" />
+              <Mapping SourceColumn="Email" DataSetColumn="Email" />
+              <Mapping SourceColumn="MANV" DataSetColumn="MANV" />
+              <Mapping SourceColumn="TENNV" DataSetColumn="TENNV" />
+              <Mapping SourceColumn="NgaySinh" DataSetColumn="NgaySinh" />
+              <Mapping SourceColumn="GioiTinh" DataSetColumn="GioiTinh" />
+              <Mapping SourceColumn="DiaChi1" DataSetColumn="DiaChi1" />
+              <Mapping SourceColumn="SoDienThoai1" DataSetColumn="SoDienThoai1" />
+              <Mapping SourceColumn="Email1" DataSetColumn="Email1" />
+              <Mapping SourceColumn="Chucvu" DataSetColumn="Chucvu" />
+              <Mapping SourceColumn="MAPHIEUNHAP1" DataSetColumn="MAPHIEUNHAP1" />
+              <Mapping SourceColumn="TENPHIEUNHAP" DataSetColumn="TENPHIEUNHAP" />
+              <Mapping SourceColumn="NGAYNHAP" DataSetColumn="NGAYNHAP" />
+              <Mapping SourceColumn="MANV1" DataSetColumn="MANV1" />
+              <Mapping SourceColumn="MASP1" DataSetColumn="MASP1" />
+              <Mapping SourceColumn="TENMON" DataSetColumn="TENMON" />
+              <Mapping SourceColumn="GIA" DataSetColumn="GIA" />
+              <Mapping SourceColumn="MOTA" DataSetColumn="MOTA" />
+              <Mapping SourceColumn="HINHANH" DataSetColumn="HINHANH" />
+              <Mapping SourceColumn="MADANHMUC" DataSetColumn="MADANHMUC" />
+              <Mapping SourceColumn="MAKM" DataSetColumn="MAKM" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetNhapXuat" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetNhapXuat" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetNhapXuat">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTableNhapXuat" msprop:Generator_RowEvHandlerName="DataTableNhapXuatRowChangeEventHandler" msprop:Generator_RowDeletedName="DataTableNhapXuatRowDeleted" msprop:Generator_RowDeletingName="DataTableNhapXuatRowDeleting" msprop:Generator_RowEvArgName="DataTableNhapXuatRowChangeEvent" msprop:Generator_TablePropName="DataTableNhapXuat" msprop:Generator_RowChangedName="DataTableNhapXuatRowChanged" msprop:Generator_UserTableName="DataTableNhapXuat" msprop:Generator_RowChangingName="DataTableNhapXuatRowChanging" msprop:Generator_RowClassName="DataTableNhapXuatRow" msprop:Generator_TableClassName="DataTableNhapXuatDataTable" msprop:Generator_TableVarName="tableDataTableNhapXuat">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MANGUYENLIEU" msprop:Generator_ColumnPropNameInTable="MANGUYENLIEUColumn" msprop:Generator_ColumnPropNameInRow="MANGUYENLIEU" msprop:Generator_UserColumnName="MANGUYENLIEU" msprop:Generator_ColumnVarNameInTable="columnMANGUYENLIEU">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MAPHIEUNHAP" msprop:Generator_ColumnPropNameInTable="MAPHIEUNHAPColumn" msprop:Generator_ColumnPropNameInRow="MAPHIEUNHAP" msprop:Generator_UserColumnName="MAPHIEUNHAP" msprop:Generator_ColumnVarNameInTable="columnMAPHIEUNHAP">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MANCC" msprop:Generator_ColumnPropNameInTable="MANCCColumn" msprop:Generator_ColumnPropNameInRow="MANCC" msprop:Generator_UserColumnName="MANCC" msprop:Generator_ColumnVarNameInTable="columnMANCC">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SOLUONG" msprop:Generator_ColumnPropNameInTable="SOLUONGColumn" msprop:Generator_ColumnPropNameInRow="SOLUONG" msprop:Generator_UserColumnName="SOLUONG" msprop:Generator_ColumnVarNameInTable="columnSOLUONG" type="xs:int" minOccurs="0" />
+              <xs:element name="DONGIA" msprop:Generator_ColumnPropNameInTable="DONGIAColumn" msprop:Generator_ColumnPropNameInRow="DONGIA" msprop:Generator_UserColumnName="DONGIA" msprop:Generator_ColumnVarNameInTable="columnDONGIA" type="xs:double" minOccurs="0" />
+              <xs:element name="THANHTIEN" msprop:Generator_ColumnPropNameInTable="THANHTIENColumn" msprop:Generator_ColumnPropNameInRow="THANHTIEN" msprop:Generator_UserColumnName="THANHTIEN" msprop:Generator_ColumnVarNameInTable="columnTHANHTIEN" type="xs:double" minOccurs="0" />
+              <xs:element name="MANGUYENLIEU1" msprop:Generator_ColumnPropNameInTable="MANGUYENLIEU1Column" msprop:Generator_ColumnPropNameInRow="MANGUYENLIEU1" msprop:Generator_UserColumnName="MANGUYENLIEU1" msprop:Generator_ColumnVarNameInTable="columnMANGUYENLIEU1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MASP" msprop:Generator_ColumnPropNameInTable="MASPColumn" msprop:Generator_ColumnPropNameInRow="MASP" msprop:Generator_UserColumnName="MASP" msprop:Generator_ColumnVarNameInTable="columnMASP">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SOLUONGSUDUNG" msprop:Generator_ColumnPropNameInTable="SOLUONGSUDUNGColumn" msprop:Generator_ColumnPropNameInRow="SOLUONGSUDUNG" msprop:Generator_UserColumnName="SOLUONGSUDUNG" msprop:Generator_ColumnVarNameInTable="columnSOLUONGSUDUNG" type="xs:int" minOccurs="0" />
+              <xs:element name="MANGUYENLIEU2" msprop:Generator_ColumnPropNameInTable="MANGUYENLIEU2Column" msprop:Generator_ColumnPropNameInRow="MANGUYENLIEU2" msprop:Generator_UserColumnName="MANGUYENLIEU2" msprop:Generator_ColumnVarNameInTable="columnMANGUYENLIEU2">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENNGUYENLIEU" msprop:Generator_ColumnPropNameInTable="TENNGUYENLIEUColumn" msprop:Generator_ColumnPropNameInRow="TENNGUYENLIEU" msprop:Generator_UserColumnName="TENNGUYENLIEU" msprop:Generator_ColumnVarNameInTable="columnTENNGUYENLIEU" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SOLUONG1" msprop:Generator_ColumnPropNameInTable="SOLUONG1Column" msprop:Generator_ColumnPropNameInRow="SOLUONG1" msprop:Generator_UserColumnName="SOLUONG1" msprop:Generator_ColumnVarNameInTable="columnSOLUONG1" type="xs:int" minOccurs="0" />
+              <xs:element name="DONVI" msprop:Generator_ColumnPropNameInTable="DONVIColumn" msprop:Generator_ColumnPropNameInRow="DONVI" msprop:Generator_UserColumnName="DONVI" msprop:Generator_ColumnVarNameInTable="columnDONVI" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MAKHO" msprop:Generator_ColumnPropNameInTable="MAKHOColumn" msprop:Generator_ColumnPropNameInRow="MAKHO" msprop:Generator_UserColumnName="MAKHO" msprop:Generator_ColumnVarNameInTable="columnMAKHO" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HANSD" msprop:Generator_ColumnPropNameInTable="HANSDColumn" msprop:Generator_ColumnPropNameInRow="HANSD" msprop:Generator_UserColumnName="HANSD" msprop:Generator_ColumnVarNameInTable="columnHANSD" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="GIANHAP" msprop:Generator_ColumnPropNameInTable="GIANHAPColumn" msprop:Generator_ColumnPropNameInRow="GIANHAP" msprop:Generator_UserColumnName="GIANHAP" msprop:Generator_ColumnVarNameInTable="columnGIANHAP" type="xs:double" minOccurs="0" />
+              <xs:element name="TRANGTHAI" msprop:Generator_ColumnPropNameInTable="TRANGTHAIColumn" msprop:Generator_ColumnPropNameInRow="TRANGTHAI" msprop:Generator_UserColumnName="TRANGTHAI" msprop:Generator_ColumnVarNameInTable="columnTRANGTHAI" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GHICHU" msprop:Generator_ColumnPropNameInTable="GHICHUColumn" msprop:Generator_ColumnPropNameInRow="GHICHU" msprop:Generator_UserColumnName="GHICHU" msprop:Generator_ColumnVarNameInTable="columnGHICHU" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MAKHO1" msprop:Generator_ColumnPropNameInTable="MAKHO1Column" msprop:Generator_ColumnPropNameInRow="MAKHO1" msprop:Generator_UserColumnName="MAKHO1" msprop:Generator_ColumnVarNameInTable="columnMAKHO1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENKHO" msprop:Generator_ColumnPropNameInTable="TENKHOColumn" msprop:Generator_ColumnPropNameInRow="TENKHO" msprop:Generator_UserColumnName="TENKHO" msprop:Generator_ColumnVarNameInTable="columnTENKHO" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MANCC1" msprop:Generator_ColumnPropNameInTable="MANCC1Column" msprop:Generator_ColumnPropNameInRow="MANCC1" msprop:Generator_UserColumnName="MANCC1" msprop:Generator_ColumnVarNameInTable="columnMANCC1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENNCC" msprop:Generator_ColumnPropNameInTable="TENNCCColumn" msprop:Generator_ColumnPropNameInRow="TENNCC" msprop:Generator_UserColumnName="TENNCC" msprop:Generator_ColumnVarNameInTable="columnTENNCC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DiaChi" msprop:Generator_ColumnPropNameInTable="DiaChiColumn" msprop:Generator_ColumnPropNameInRow="DiaChi" msprop:Generator_UserColumnName="DiaChi" msprop:Generator_ColumnVarNameInTable="columnDiaChi" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SoDienThoai" msprop:Generator_ColumnPropNameInTable="SoDienThoaiColumn" msprop:Generator_ColumnPropNameInRow="SoDienThoai" msprop:Generator_UserColumnName="SoDienThoai" msprop:Generator_ColumnVarNameInTable="columnSoDienThoai" type="xs:int" minOccurs="0" />
+              <xs:element name="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_UserColumnName="Email" msprop:Generator_ColumnVarNameInTable="columnEmail" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MANV" msprop:Generator_ColumnPropNameInTable="MANVColumn" msprop:Generator_ColumnPropNameInRow="MANV" msprop:Generator_UserColumnName="MANV" msprop:Generator_ColumnVarNameInTable="columnMANV">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENNV" msprop:Generator_ColumnPropNameInTable="TENNVColumn" msprop:Generator_ColumnPropNameInRow="TENNV" msprop:Generator_UserColumnName="TENNV" msprop:Generator_ColumnVarNameInTable="columnTENNV" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NgaySinh" msprop:Generator_ColumnPropNameInTable="NgaySinhColumn" msprop:Generator_ColumnPropNameInRow="NgaySinh" msprop:Generator_UserColumnName="NgaySinh" msprop:Generator_ColumnVarNameInTable="columnNgaySinh" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="GioiTinh" msprop:Generator_ColumnPropNameInTable="GioiTinhColumn" msprop:Generator_ColumnPropNameInRow="GioiTinh" msprop:Generator_UserColumnName="GioiTinh" msprop:Generator_ColumnVarNameInTable="columnGioiTinh" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="5" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DiaChi1" msprop:Generator_ColumnPropNameInTable="DiaChi1Column" msprop:Generator_ColumnPropNameInRow="DiaChi1" msprop:Generator_UserColumnName="DiaChi1" msprop:Generator_ColumnVarNameInTable="columnDiaChi1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SoDienThoai1" msprop:Generator_ColumnPropNameInTable="SoDienThoai1Column" msprop:Generator_ColumnPropNameInRow="SoDienThoai1" msprop:Generator_UserColumnName="SoDienThoai1" msprop:Generator_ColumnVarNameInTable="columnSoDienThoai1" type="xs:int" minOccurs="0" />
+              <xs:element name="Email1" msprop:Generator_ColumnPropNameInTable="Email1Column" msprop:Generator_ColumnPropNameInRow="Email1" msprop:Generator_UserColumnName="Email1" msprop:Generator_ColumnVarNameInTable="columnEmail1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Chucvu" msprop:Generator_ColumnPropNameInTable="ChucvuColumn" msprop:Generator_ColumnPropNameInRow="Chucvu" msprop:Generator_UserColumnName="Chucvu" msprop:Generator_ColumnVarNameInTable="columnChucvu" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MAPHIEUNHAP1" msprop:Generator_ColumnPropNameInTable="MAPHIEUNHAP1Column" msprop:Generator_ColumnPropNameInRow="MAPHIEUNHAP1" msprop:Generator_UserColumnName="MAPHIEUNHAP1" msprop:Generator_ColumnVarNameInTable="columnMAPHIEUNHAP1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENPHIEUNHAP" msprop:Generator_ColumnPropNameInTable="TENPHIEUNHAPColumn" msprop:Generator_ColumnPropNameInRow="TENPHIEUNHAP" msprop:Generator_UserColumnName="TENPHIEUNHAP" msprop:Generator_ColumnVarNameInTable="columnTENPHIEUNHAP" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NGAYNHAP" msprop:Generator_ColumnPropNameInTable="NGAYNHAPColumn" msprop:Generator_ColumnPropNameInRow="NGAYNHAP" msprop:Generator_UserColumnName="NGAYNHAP" msprop:Generator_ColumnVarNameInTable="columnNGAYNHAP" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="MANV1" msprop:Generator_ColumnPropNameInTable="MANV1Column" msprop:Generator_ColumnPropNameInRow="MANV1" msprop:Generator_UserColumnName="MANV1" msprop:Generator_ColumnVarNameInTable="columnMANV1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MASP1" msprop:Generator_ColumnPropNameInTable="MASP1Column" msprop:Generator_ColumnPropNameInRow="MASP1" msprop:Generator_UserColumnName="MASP1" msprop:Generator_ColumnVarNameInTable="columnMASP1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENMON" msprop:Generator_ColumnPropNameInTable="TENMONColumn" msprop:Generator_ColumnPropNameInRow="TENMON" msprop:Generator_UserColumnName="TENMON" msprop:Generator_ColumnVarNameInTable="columnTENMON" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GIA" msprop:Generator_ColumnPropNameInTable="GIAColumn" msprop:Generator_ColumnPropNameInRow="GIA" msprop:Generator_UserColumnName="GIA" msprop:Generator_ColumnVarNameInTable="columnGIA" type="xs:double" minOccurs="0" />
+              <xs:element name="MOTA" msprop:Generator_ColumnPropNameInTable="MOTAColumn" msprop:Generator_ColumnPropNameInRow="MOTA" msprop:Generator_UserColumnName="MOTA" msprop:Generator_ColumnVarNameInTable="columnMOTA" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HINHANH" msprop:Generator_ColumnPropNameInTable="HINHANHColumn" msprop:Generator_ColumnPropNameInRow="HINHANH" msprop:Generator_UserColumnName="HINHANH" msprop:Generator_ColumnVarNameInTable="columnHINHANH" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MADANHMUC" msprop:Generator_ColumnPropNameInTable="MADANHMUCColumn" msprop:Generator_ColumnPropNameInRow="MADANHMUC" msprop:Generator_UserColumnName="MADANHMUC" msprop:Generator_ColumnVarNameInTable="columnMADANHMUC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MAKM" msprop:Generator_ColumnPropNameInTable="MAKMColumn" msprop:Generator_ColumnPropNameInRow="MAKM" msprop:Generator_UserColumnName="MAKM" msprop:Generator_ColumnVarNameInTable="columnMAKM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:DataTableNhapXuat" />
+      <xs:field xpath="mstns:MANGUYENLIEU" />
+      <xs:field xpath="mstns:MAPHIEUNHAP" />
+      <xs:field xpath="mstns:MANCC" />
+      <xs:field xpath="mstns:MANGUYENLIEU1" />
+      <xs:field xpath="mstns:MASP" />
+      <xs:field xpath="mstns:MANGUYENLIEU2" />
+      <xs:field xpath="mstns:MAKHO1" />
+      <xs:field xpath="mstns:MANCC1" />
+      <xs:field xpath="mstns:MANV" />
+      <xs:field xpath="mstns:MAPHIEUNHAP1" />
+      <xs:field xpath="mstns:MASP1" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

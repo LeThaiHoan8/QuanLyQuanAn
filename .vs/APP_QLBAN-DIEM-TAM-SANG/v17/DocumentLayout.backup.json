@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|d:\\d.thu_muc_user\\app_qlban-diem-tam-sang\\app_qlban-diem-tam-sang\\folder_form\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|solutionrelative:app_qlban-diem-tam-sang\\folder_form\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|d:\\d.thu_muc_user\\app_qlban-diem-tam-sang\\app_qlban-diem-tam-sang\\folder_form\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|solutionrelative:app_qlban-diem-tam-sang\\folder_form\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|d:\\d.thu_muc_user\\app_qlban-diem-tam-sang\\app_qlban-diem-tam-sang\\folder_form\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4E67B34-76DE-4B27-BABD-7FD2EB6BAE37}|APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG.csproj|solutionrelative:app_qlban-diem-tam-sang\\folder_form\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 659,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmMain.cs",
+              "RelativeDocumentMoniker": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmMain.cs",
+              "ToolTip": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmMain.cs [Design]",
+              "RelativeToolTip": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T02:29:19.374Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "RelativeDocumentMoniker": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "ToolTip": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "RelativeToolTip": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T02:28:57.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "RelativeDocumentMoniker": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs",
+              "ToolTip": "D:\\D.THU_MUC_USER\\APP_QLBAN-DIEM-TAM-SANG\\APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs [Design]",
+              "RelativeToolTip": "APP_QLBAN-DIEM-TAM-SANG\\folder_form\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T02:28:55.601Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 37,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
